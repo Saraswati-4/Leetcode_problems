@@ -44,6 +44,7 @@ A collection of LeetCode questions - Created using [LeetHub v2](https://github.c
 ## Database
 |  |
 | ------- |
+| [0175-combine-two-tables](https://github.com/Saraswati-4/Leetcode_problems/tree/master/0175-combine-two-tables) |
 | [0181-employees-earning-more-than-their-managers](https://github.com/Saraswati-4/Leetcode_problems/tree/master/0181-employees-earning-more-than-their-managers) |
 | [0196-delete-duplicate-emails](https://github.com/Saraswati-4/Leetcode_problems/tree/master/0196-delete-duplicate-emails) |
 | [0511-game-play-analysis-i](https://github.com/Saraswati-4/Leetcode_problems/tree/master/0511-game-play-analysis-i) |
