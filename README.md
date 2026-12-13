@@ -49,6 +49,7 @@ A collection of LeetCode questions - Created using [LeetHub v2](https://github.c
 | [0196-delete-duplicate-emails](https://github.com/Saraswati-4/Leetcode_problems/tree/master/0196-delete-duplicate-emails) |
 | [0511-game-play-analysis-i](https://github.com/Saraswati-4/Leetcode_problems/tree/master/0511-game-play-analysis-i) |
 | [0607-sales-person](https://github.com/Saraswati-4/Leetcode_problems/tree/master/0607-sales-person) |
+| [0620-not-boring-movies](https://github.com/Saraswati-4/Leetcode_problems/tree/master/0620-not-boring-movies) |
 | [0627-swap-sex-of-employees](https://github.com/Saraswati-4/Leetcode_problems/tree/master/0627-swap-sex-of-employees) |
 | [1068-product-sales-analysis-i](https://github.com/Saraswati-4/Leetcode_problems/tree/master/1068-product-sales-analysis-i) |
 | [1327-list-the-products-ordered-in-a-period](https://github.com/Saraswati-4/Leetcode_problems/tree/master/1327-list-the-products-ordered-in-a-period) |
