@@ -80,6 +80,7 @@ A collection of LeetCode questions - Created using [LeetHub v2](https://github.c
 | [0189-rotate-array](https://github.com/Saraswati-4/Leetcode_problems/tree/master/0189-rotate-array) |
 | [0441-arranging-coins](https://github.com/Saraswati-4/Leetcode_problems/tree/master/0441-arranging-coins) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Saraswati-4/Leetcode_problems/tree/master/0628-maximum-product-of-three-numbers) |
+| [0728-self-dividing-numbers](https://github.com/Saraswati-4/Leetcode_problems/tree/master/0728-self-dividing-numbers) |
 | [1952-three-divisors](https://github.com/Saraswati-4/Leetcode_problems/tree/master/1952-three-divisors) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Saraswati-4/Leetcode_problems/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2235-add-two-integers](https://github.com/Saraswati-4/Leetcode_problems/tree/master/2235-add-two-integers) |
