@@ -84,6 +84,7 @@ A collection of LeetCode questions - Created using [LeetHub v2](https://github.c
 | [2235-add-two-integers](https://github.com/Saraswati-4/Leetcode_problems/tree/master/2235-add-two-integers) |
 | [2413-smallest-even-multiple](https://github.com/Saraswati-4/Leetcode_problems/tree/master/2413-smallest-even-multiple) |
 | [2481-minimum-cuts-to-divide-a-circle](https://github.com/Saraswati-4/Leetcode_problems/tree/master/2481-minimum-cuts-to-divide-a-circle) |
+| [2485-find-the-pivot-integer](https://github.com/Saraswati-4/Leetcode_problems/tree/master/2485-find-the-pivot-integer) |
 | [2579-count-total-number-of-colored-cells](https://github.com/Saraswati-4/Leetcode_problems/tree/master/2579-count-total-number-of-colored-cells) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/Saraswati-4/Leetcode_problems/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3312-sorted-gcd-pair-queries](https://github.com/Saraswati-4/Leetcode_problems/tree/master/3312-sorted-gcd-pair-queries) |
@@ -214,6 +215,7 @@ A collection of LeetCode questions - Created using [LeetHub v2](https://github.c
 ## Prefix Sum
 |  |
 | ------- |
+| [2485-find-the-pivot-integer](https://github.com/Saraswati-4/Leetcode_problems/tree/master/2485-find-the-pivot-integer) |
 | [3312-sorted-gcd-pair-queries](https://github.com/Saraswati-4/Leetcode_problems/tree/master/3312-sorted-gcd-pair-queries) |
 ## Geometry
 |  |
