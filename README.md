@@ -75,6 +75,7 @@ A collection of LeetCode questions - Created using [LeetHub v2](https://github.c
 ## Math
 |  |
 | ------- |
+| [0009-palindrome-number](https://github.com/Saraswati-4/Leetcode_problems/tree/master/0009-palindrome-number) |
 | [0043-multiply-strings](https://github.com/Saraswati-4/Leetcode_problems/tree/master/0043-multiply-strings) |
 | [0189-rotate-array](https://github.com/Saraswati-4/Leetcode_problems/tree/master/0189-rotate-array) |
 | [0441-arranging-coins](https://github.com/Saraswati-4/Leetcode_problems/tree/master/0441-arranging-coins) |
