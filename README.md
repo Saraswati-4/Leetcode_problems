@@ -58,6 +58,7 @@ A collection of LeetCode questions - Created using [LeetHub v2](https://github.c
 | [0627-swap-sex-of-employees](https://github.com/Saraswati-4/Leetcode_problems/tree/master/0627-swap-sex-of-employees) |
 | [1068-product-sales-analysis-i](https://github.com/Saraswati-4/Leetcode_problems/tree/master/1068-product-sales-analysis-i) |
 | [1141-user-activity-for-the-past-30-days-i](https://github.com/Saraswati-4/Leetcode_problems/tree/master/1141-user-activity-for-the-past-30-days-i) |
+| [1193-monthly-transactions-i](https://github.com/Saraswati-4/Leetcode_problems/tree/master/1193-monthly-transactions-i) |
 | [1327-list-the-products-ordered-in-a-period](https://github.com/Saraswati-4/Leetcode_problems/tree/master/1327-list-the-products-ordered-in-a-period) |
 | [1378-replace-employee-id-with-the-unique-identifier](https://github.com/Saraswati-4/Leetcode_problems/tree/master/1378-replace-employee-id-with-the-unique-identifier) |
 | [1407-top-travellers](https://github.com/Saraswati-4/Leetcode_problems/tree/master/1407-top-travellers) |
