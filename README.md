@@ -87,6 +87,7 @@ A collection of LeetCode questions - Created using [LeetHub v2](https://github.c
 | [0441-arranging-coins](https://github.com/Saraswati-4/Leetcode_problems/tree/master/0441-arranging-coins) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Saraswati-4/Leetcode_problems/tree/master/0628-maximum-product-of-three-numbers) |
 | [0728-self-dividing-numbers](https://github.com/Saraswati-4/Leetcode_problems/tree/master/0728-self-dividing-numbers) |
+| [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/Saraswati-4/Leetcode_problems/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [1952-three-divisors](https://github.com/Saraswati-4/Leetcode_problems/tree/master/1952-three-divisors) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Saraswati-4/Leetcode_problems/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2235-add-two-integers](https://github.com/Saraswati-4/Leetcode_problems/tree/master/2235-add-two-integers) |
@@ -132,6 +133,7 @@ A collection of LeetCode questions - Created using [LeetHub v2](https://github.c
 | [0086-partition-list](https://github.com/Saraswati-4/Leetcode_problems/tree/master/0086-partition-list) |
 | [0148-sort-list](https://github.com/Saraswati-4/Leetcode_problems/tree/master/0148-sort-list) |
 | [0328-odd-even-linked-list](https://github.com/Saraswati-4/Leetcode_problems/tree/master/0328-odd-even-linked-list) |
+| [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/Saraswati-4/Leetcode_problems/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 ## Two Pointers
 |  |
 | ------- |
