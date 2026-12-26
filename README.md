@@ -29,6 +29,7 @@ A collection of LeetCode questions - Created using [LeetHub v2](https://github.c
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Saraswati-4/Leetcode_problems/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3731-find-missing-elements](https://github.com/Saraswati-4/Leetcode_problems/tree/master/3731-find-missing-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Saraswati-4/Leetcode_problems/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3842-toggle-light-bulbs](https://github.com/Saraswati-4/Leetcode_problems/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Saraswati-4/Leetcode_problems/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Saraswati-4/Leetcode_problems/tree/master/3875-construct-uniform-parity-array-i) |
 ## Dynamic Programming
@@ -124,6 +125,7 @@ A collection of LeetCode questions - Created using [LeetHub v2](https://github.c
 | [0657-robot-return-to-origin](https://github.com/Saraswati-4/Leetcode_problems/tree/master/0657-robot-return-to-origin) |
 | [1929-concatenation-of-array](https://github.com/Saraswati-4/Leetcode_problems/tree/master/1929-concatenation-of-array) |
 | [2390-removing-stars-from-a-string](https://github.com/Saraswati-4/Leetcode_problems/tree/master/2390-removing-stars-from-a-string) |
+| [3842-toggle-light-bulbs](https://github.com/Saraswati-4/Leetcode_problems/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Saraswati-4/Leetcode_problems/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 ## Linked List
 |  |
@@ -170,6 +172,7 @@ A collection of LeetCode questions - Created using [LeetHub v2](https://github.c
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Saraswati-4/Leetcode_problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3731-find-missing-elements](https://github.com/Saraswati-4/Leetcode_problems/tree/master/3731-find-missing-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Saraswati-4/Leetcode_problems/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3842-toggle-light-bulbs](https://github.com/Saraswati-4/Leetcode_problems/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Saraswati-4/Leetcode_problems/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 ## Merge Sort
 |  |
@@ -189,6 +192,7 @@ A collection of LeetCode questions - Created using [LeetHub v2](https://github.c
 | [3483-unique-3-digit-even-numbers](https://github.com/Saraswati-4/Leetcode_problems/tree/master/3483-unique-3-digit-even-numbers) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Saraswati-4/Leetcode_problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3731-find-missing-elements](https://github.com/Saraswati-4/Leetcode_problems/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/Saraswati-4/Leetcode_problems/tree/master/3842-toggle-light-bulbs) |
 ## Binary Search
 |  |
 | ------- |
