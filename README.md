@@ -106,6 +106,7 @@ A collection of LeetCode questions - Created using [LeetHub v2](https://github.c
 | [3754-concatenate-non-zero-digits-and-multiply-by-sum-i](https://github.com/Saraswati-4/Leetcode_problems/tree/master/3754-concatenate-non-zero-digits-and-multiply-by-sum-i) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Saraswati-4/Leetcode_problems/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Saraswati-4/Leetcode_problems/tree/master/3875-construct-uniform-parity-array-i) |
+| [3894-traffic-signal-color](https://github.com/Saraswati-4/Leetcode_problems/tree/master/3894-traffic-signal-color) |
 ## String
 |  |
 | ------- |
@@ -118,6 +119,7 @@ A collection of LeetCode questions - Created using [LeetHub v2](https://github.c
 | [3499-maximize-active-section-with-trade-i](https://github.com/Saraswati-4/Leetcode_problems/tree/master/3499-maximize-active-section-with-trade-i) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/Saraswati-4/Leetcode_problems/tree/master/3517-smallest-palindromic-rearrangement-i) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Saraswati-4/Leetcode_problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3894-traffic-signal-color](https://github.com/Saraswati-4/Leetcode_problems/tree/master/3894-traffic-signal-color) |
 ## Simulation
 |  |
 | ------- |
@@ -127,6 +129,7 @@ A collection of LeetCode questions - Created using [LeetHub v2](https://github.c
 | [2390-removing-stars-from-a-string](https://github.com/Saraswati-4/Leetcode_problems/tree/master/2390-removing-stars-from-a-string) |
 | [3842-toggle-light-bulbs](https://github.com/Saraswati-4/Leetcode_problems/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Saraswati-4/Leetcode_problems/tree/master/3867-sum-of-gcd-of-formed-pairs) |
+| [3894-traffic-signal-color](https://github.com/Saraswati-4/Leetcode_problems/tree/master/3894-traffic-signal-color) |
 ## Linked List
 |  |
 | ------- |
