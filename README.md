@@ -275,4 +275,8 @@ A collection of LeetCode questions - Created using [LeetHub v2](https://github.c
 |  |
 | ------- |
 | [3483-unique-3-digit-even-numbers](https://github.com/Saraswati-4/Leetcode_problems/tree/master/3483-unique-3-digit-even-numbers) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/Saraswati-4/Leetcode_problems/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
