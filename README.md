@@ -201,6 +201,7 @@ A collection of LeetCode questions - Created using [LeetHub v2](https://github.c
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/Saraswati-4/Leetcode_problems/tree/master/0004-median-of-two-sorted-arrays) |
 | [0074-search-a-2d-matrix](https://github.com/Saraswati-4/Leetcode_problems/tree/master/0074-search-a-2d-matrix) |
+| [0278-first-bad-version](https://github.com/Saraswati-4/Leetcode_problems/tree/master/0278-first-bad-version) |
 | [0287-find-the-duplicate-number](https://github.com/Saraswati-4/Leetcode_problems/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Saraswati-4/Leetcode_problems/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Saraswati-4/Leetcode_problems/tree/master/0350-intersection-of-two-arrays-ii) |
@@ -279,4 +280,8 @@ A collection of LeetCode questions - Created using [LeetHub v2](https://github.c
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/Saraswati-4/Leetcode_problems/tree/master/1791-find-center-of-star-graph) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Saraswati-4/Leetcode_problems/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
